@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Outer blueprint frame with ~10% margin -->
+  <rect x="14" y="14" width="100" height="100" rx="22" stroke="#6366F1" stroke-width="6" fill="#6366F1" fill-opacity="0.12"/>
+  <!-- Crosshair / compass axes -->
+  <path d="M64 26V40M64 88V102M26 64H40M88 64H102" stroke="#818CF8" stroke-width="5" stroke-linecap="round"/>
+  <!-- Central design spark diamond -->
+  <path d="M64 36L74 54L92 64L74 74L64 92L54 74L36 64L54 54Z" fill="#6366F1" stroke="#EEF2FF" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Core node -->
+  <circle cx="64" cy="64" r="6" fill="#EEF2FF"/>
+</svg>
