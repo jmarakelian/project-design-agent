@@ -23,6 +23,13 @@ Classifies the user's project before deep research or design so every downstream
 - **In `spark` or `outline` mode (Interactive):** If the user's prompt leaves 2+ key dimensions unclear (especially platform or value loop), ask **at most 3–4 crisp questions** (or use `ask_question` for clear choices) before locking `projectDNA`.
 - **In `research` or `deep-dive` mode (Autonomous):** Infer sensible defaults from the prompt, record them in `.project-design/state.json` under `projectDNA` (marking inferred fields), and proceed immediately without stalling.
 
-## Output
+## Output & Domain Track Routing
 
-Update `.project-design/state.json` with the populated `projectDNA` object and list the tailored **Research Lenses** and **Design Modules** that apply to this medium.
+Update `.project-design/state.json` with the populated `projectDNA` object (including `"domainTracks"`), then load the matching domain track skill(s) for all downstream `research`, `outline`, and `deep-dive` work:
+
+| `projectDNA.medium` | Domain Track Skill to Load |
+| :--- | :--- |
+| `mobile-game`, `pc-console-game`, `web-game` | `game-design` |
+| `web-app`, `desktop-app` | `app-product-design` |
+| `ai-plugin`, `cli-devtools` | `plugin-tool-design` |
+| `hybrid` / multi-surface | Load every matching domain track (e.g., `game-design` + `app-product-design`) |

@@ -43,7 +43,8 @@ Manages the active design mode for the current workspace by reading and updating
 3. **Handle Enter / Switch Mode:**
    - Update `"mode"` and `"updatedAt"` in `.project-design/state.json` (create the file if missing).
    - If `"projectDNA.medium"` is empty and the user has provided an idea (or is entering `research`/`outline`/`deep-dive`), run `project-design-intake` first to classify the project.
-   - Briefly confirm the mode switch in 1 line, then immediately begin executing in that mode (load the corresponding skill: `market-research`, `design-outline`, `design-deep-dive`, `design-handoff`, or invoke `design-critic` for `critic`).
+   - Briefly confirm the mode switch in 1 line, then immediately begin executing in that mode (load the corresponding mode skill: `market-research`, `design-outline`, `design-deep-dive`, `design-handoff`, or invoke `design-critic` for `critic`).
+   - Whenever executing `research`, `outline`, or `deep-dive`, also load the matching domain track skill(s) from `projectDNA.medium` (`game-design`, `app-product-design`, `plugin-tool-design`).
    - At natural stopping points in a mode, suggest the logical next mode without forcing it.
 4. **Handle Exit** (*"exit design mode"*, *"design off"*):
    - Set `"mode": "off"` in `.project-design/state.json`.
