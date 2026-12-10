@@ -33,6 +33,9 @@ Manages the active design mode for the current workspace by reading and updating
     "inferredFields": []
   },
   "conceptSummary": "",
+  "preferences": [],
+  "decisions": [],
+  "rejectedIdeas": [],
   "artifacts": [],
   "criticVerdict": "",
   "updatedAt": "ISO-8601 timestamp"

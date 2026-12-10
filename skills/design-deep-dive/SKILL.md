@@ -5,7 +5,7 @@ description: Autonomously produce detailed, platform-specific design specificati
 
 # Design Deep-Dive Specification
 
-Works **autonomously** from `.project-design/state.json`, `docs/design/RESEARCH.md`, and `docs/design/OUTLINE.md` to produce an unambiguous, build-ready design specification. **Do not write application code.**
+Works **autonomously** from `.project-design/state.json` (respecting all recorded `preferences`, `decisions`, and `rejectedIdeas`), `docs/design/RESEARCH.md`, and `docs/design/OUTLINE.md` to produce an unambiguous, build-ready design specification. **Do not write application code.**
 
 ## Deliverables
 
