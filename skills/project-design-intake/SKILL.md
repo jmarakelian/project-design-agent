@@ -36,4 +36,4 @@ Update `.project-design/state.json` with the populated `projectDNA` object, set 
 | `ai-plugin`, `cli-devtools` | `plugin-tool-design` |
 | `backend-api` | `backend-api-design` |
 
-Each working directory is locked to **one** domain track. If the project also needs a companion surface in a different domain (e.g., a companion website for a game), keep this directory locked to its primary track and use **export design context** (`.project-design/portable-context.json`) to carry the shared vision, pillars, preferences, and decisions into a new project directory.
+Each working directory is locked to **one** domain track. If the project needs a backend alongside a client/game/AI product, you can attach `backend-api-design` as a companion skill (`"backendAttached": true`, writing to `docs/design/backend/`). For any other companion surface in a different domain (e.g., a marketing website for a game), keep this directory locked to its primary track and use **export design context** (`.project-design/portable-context.json`) to start a new project directory.

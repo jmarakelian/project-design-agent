@@ -3,9 +3,17 @@ name: backend-api-design
 description: Domain track for backend services, APIs, event-driven/data pipelines, and developer SDKs. Covers API contracts, versioning, data consistency, security, and observability.
 ---
 
-# Backend, API & SDK Design Domain Track
+# Backend, API & SDK Design (Standalone or Companion Skill)
 
-Loaded when `projectDNA.medium` is `backend-api` (REST/GraphQL/gRPC services, webhooks, data/event pipelines, or developer SDKs/libraries). Use alongside `market-research`, `design-outline`, and `design-deep-dive`.
+Can be used in two ways:
+1. **Standalone `domainTrack`** (`projectDNA.medium` is `backend-api`): Writes to standard `docs/design/` files (`RESEARCH.md`, `OUTLINE.md`, `DESIGN_DOC.md`, `FEATURE_MATRIX.md`, `ROADMAP.md`).
+2. **Attachable Companion Skill** (`"backendAttached": true` alongside any locked primary domain such as `game-design`, `mobile-app-design`, `app-product-design`, `ai-product-design`, or `plugin-tool-design`):
+   - **Never overwrite** the primary domain's `docs/design/*.md` files.
+   - Write all backend-specific deliverables to **`docs/design/backend/`**:
+     - `docs/design/backend/BACKEND_DESIGN.md` — API contracts, data schema, auth/multi-tenancy, async/webhooks, SLAs & observability.
+     - `docs/design/backend/BACKEND_FEATURE_MATRIX.md` — Endpoints, background jobs, security/rate-limit items, and acceptance criteria.
+     - `docs/design/backend/BACKEND_ROADMAP.md` — Backend milestones aligned with the primary project's `docs/design/ROADMAP.md`.
+   - Add those `docs/design/backend/...` paths to `artifacts` in `.project-design/state.json`.
 
 ## Domain Lenses
 
