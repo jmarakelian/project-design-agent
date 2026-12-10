@@ -20,7 +20,7 @@ Classifies the user's project before deep research or design so every downstream
 
 ## Adaptive Behavior
 
-- **In `spark` or `outline` mode (Interactive):** If the user's prompt leaves 2+ key dimensions unclear (especially platform or value loop), ask **at most 3–4 crisp questions** (or use `ask_question` for clear choices) before locking `projectDNA`.
+- **In `spark` or `outline` mode (Interactive):** If the user's prompt leaves 2+ key dimensions unclear (especially platform or value loop), ask **at most 3–4 crisp questions** (or use a structured choice tool if available) before locking `projectDNA`.
 - **In `research` or `deep-dive` mode (Autonomous):** Infer sensible defaults from the prompt, record them in `.project-design/state.json` under `projectDNA` (marking inferred fields), and proceed immediately without stalling.
 
 ## Output & Domain Track Lock

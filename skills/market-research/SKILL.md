@@ -25,6 +25,7 @@ Adapt the sources and questions to the project's `medium` and `platforms`:
 ## Execution
 
 - Use `search_web` (or delegate parallel tracks to the `market-researcher` subagent) to gather real, current evidence.
+- **Offline / Restricted Search Fallback:** If `search_web` is unavailable, disabled, or rate-limited, never fabricate sources or competitor data—prompt the user for any domain/competitor notes they have, or explicitly label the resulting sections as **Unverified Hypotheses** in `docs/design/RESEARCH.md`.
 - **Evidence Discipline:** Clearly separate **Verified Findings** (with sources/URLs) from **Inferred Opportunities** or **Unverified Assumptions**. Never invent stats or market figures.
 
 ## Output (`docs/design/RESEARCH.md`)

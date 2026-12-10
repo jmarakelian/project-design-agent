@@ -23,6 +23,7 @@ Switch modes naturally in chat (e.g., *"Enter spark mode"*, *"Switch to research
 - **Attachable Backend Design (`backend-api-design`):** Because most apps, games, and AI products need a backend, `backend-api-design` is the one skill that can be attached to any locked domain (*"attach backend design"* -> `"backendAttached": true`). It writes exclusively to `docs/design/backend/` (`BACKEND_DESIGN.md`, `BACKEND_FEATURE_MATRIX.md`, `BACKEND_ROADMAP.md`) so it never overwrites your primary domain's files.
 - **Cross-Domain Export / Import:** Say *"export design context"* to generate `.project-design/portable-context.json` (carrying over your title, `conceptSummary`, target persona, design pillars, preferences, decisions, rejected ideas, and research highlights—without old platform baggage). Copy it into a new project directory and say *"import design context"* to start a new domain track from that shared foundation.
 - **Design Deliverables:** Written as structured Markdown + Mermaid diagrams under `docs/design/`.
+- **Version Control Tip (Target Repos):** Commit `docs/design/` and `.project-design/state.json` if you want team-wide or multi-chat continuity tracked in Git; add `.project-design/` to `.gitignore` if you prefer keeping design mode state local.
 
 ## Installing / Using Locally
 

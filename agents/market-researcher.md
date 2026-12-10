@@ -16,5 +16,6 @@ Given a project's `projectDNA` (medium, platforms, value loop, business model) a
 
 ## Output Rules
 - Separate **Verified Findings** (cite URLs/sources you actually observed) from **Inferred Opportunities** or **Assumptions**.
+- **Offline / Restricted Search Fallback:** If `search_web` is unavailable or blocked, state that clearly and label any domain reasoning as **Unverified Hypotheses** rather than inventing citations.
 - Never invent statistics, revenue numbers, or competitor features you didn't observe.
 - Return a concise, structured report ready to be synthesized into `docs/design/RESEARCH.md`.

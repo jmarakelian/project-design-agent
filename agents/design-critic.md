@@ -17,6 +17,7 @@ Respect the user's recorded `preferences`, `decisions`, and `rejectedIdeas` in `
 4. **Platform & Policy Risks:** Are there App Store / Console / Steam / OS / AI-plugin sandbox, privacy, or certification blockers that the design ignores?
 5. **Monetization vs. Trust Tension:** Does the business model conflict with the target audience's expectations or create pay-to-win / dark-pattern backlash?
 6. **Technical & Content Bottlenecks:** Are there hidden asset-pipeline, multiplayer, cross-platform parity, or latency traps?
+7. **Security, Privacy & Telemetry Gaps:** Are PII boundaries, authN/authZ, deletion/export rules, or basic activation/retention/error telemetry missing?
 
 ## Output Format
 Follow the plugin's `templates/CRITIQUE.md` skeleton to produce `docs/design/CRITIQUE.md` (Verdict, Critical Blockers with recommended fixes, MVP Scope Cuts, Retention Risks, Platform/Policy/Technical Risks, and Open Questions).
