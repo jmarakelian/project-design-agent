@@ -10,7 +10,7 @@ Classifies the user's project before deep research or design so every downstream
 ## The 4 DNA Dimensions
 
 1. **Medium & Platforms:**
-   - Examples: `web-app`, `mobile-game` (iOS/Android), `pc-console-game` (macOS/Linux/Windows/Switch/PS5/Xbox), `desktop-app` (macOS/Windows/Linux), `ai-plugin` (Antigravity/IDE/MCP/Browser extension), `cli-devtools`.
+   - Examples: `web-app`, `mobile-app` (iOS/Android non-game), `desktop-app` (macOS/Windows/Linux), `mobile-game` (iOS/Android), `pc-console-game` (macOS/Linux/Windows/Switch/PS5/Xbox), `web-game`, `ai-product` (RAG/agents/copilot/gen-AI app), `ai-plugin` (Antigravity/IDE/MCP/Browser extension), `backend-api` (services/APIs/pipelines/SDKs), `cli-devtools`.
 2. **Primary Value Loop:**
    - What brings the user/player back? (e.g., *core gameplay loop & progression*, *productivity/creative workflow*, *automation/agentic trigger*, *social/multiplayer interaction*, *utility/data insight*).
 3. **Distribution & Business Model:**
@@ -30,7 +30,10 @@ Update `.project-design/state.json` with the populated `projectDNA` object, set 
 | `projectDNA.medium` | Locked `domainTrack` Skill |
 | :--- | :--- |
 | `mobile-game`, `pc-console-game`, `web-game` | `game-design` |
+| `mobile-app` | `mobile-app-design` |
 | `web-app`, `desktop-app` | `app-product-design` |
+| `ai-product` | `ai-product-design` |
 | `ai-plugin`, `cli-devtools` | `plugin-tool-design` |
+| `backend-api` | `backend-api-design` |
 
 Each working directory is locked to **one** domain track. If the project also needs a companion surface in a different domain (e.g., a companion website for a game), keep this directory locked to its primary track and use **export design context** (`.project-design/portable-context.json`) to carry the shared vision, pillars, preferences, and decisions into a new project directory.

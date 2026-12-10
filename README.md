@@ -19,7 +19,7 @@ Switch modes naturally in chat (e.g., *"Enter spark mode"*, *"Switch to research
 ## State, Domain Lock & Cross-Domain Export
 
 - **Mode & Project DNA State:** `.project-design/state.json` in your target project workspace (also persists `preferences`, `decisions`, and `rejectedIdeas` across chats).
-- **Workspace Domain Lock:** Once a project is classified, its working directory locks to **one** domain track (`game-design`, `app-product-design`, or `plugin-tool-design`) so design specs stay focused and consistent.
+- **Workspace Domain Lock:** Once a project is classified, its working directory locks to **one** domain track (`game-design`, `mobile-app-design`, `app-product-design`, `ai-product-design`, `plugin-tool-design`, or `backend-api-design`) so design specs stay focused and consistent.
 - **Cross-Domain Export / Import:** Say *"export design context"* to generate `.project-design/portable-context.json` (carrying over your title, `conceptSummary`, target persona, design pillars, preferences, decisions, rejected ideas, and research highlights—without old platform baggage). Copy it into a new project directory and say *"import design context"* to start a new domain track from that shared foundation.
 - **Design Deliverables:** Written as structured Markdown + Mermaid diagrams under `docs/design/`.
 
