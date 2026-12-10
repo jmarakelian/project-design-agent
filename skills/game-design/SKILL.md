@@ -5,7 +5,7 @@ description: Domain track for mobile, PC (macOS/Linux/Windows), and console game
 
 # Game Design Domain Track
 
-Loaded when `projectDNA.medium` is a game (`mobile-game`, `pc-console-game`, `web-game`, or `hybrid` with a game component). Use alongside `market-research`, `design-outline`, and `design-deep-dive` to inject game-specific depth.
+Loaded when `projectDNA.medium` is a game (`mobile-game`, `pc-console-game`, or `web-game`). Use alongside `market-research`, `design-outline`, and `design-deep-dive` to inject game-specific depth.
 
 ## Domain Lenses
 

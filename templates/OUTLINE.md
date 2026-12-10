@@ -25,11 +25,11 @@ flowchart LR
 ```
 
 ## 5. Table-Stakes vs. Specialty Matrix
-| Feature | Category (`Table-Stakes` / `Specialty`) | Target (`In for v1` / `Out of Scope`) | Notes |
+| Feature | Category (`Table-Stakes` / `Specialty`) | Target (`MVP` / `V1` / `Out of Scope`) | Notes |
 | :--- | :--- | :--- | :--- |
-| ... | Table-Stakes | In for v1 | ... |
-| ... | Specialty | In for v1 | ... |
+| ... | Table-Stakes | MVP | ... |
+| ... | Specialty | MVP | ... |
 
 ## 6. Explicit Scope Boundaries
-- **In for v1:** ...
-- **Out of Scope (Not v1):** ...
+- **In for MVP / V1:** ...
+- **Out of Scope (Post-Launch / Not v1):** ...

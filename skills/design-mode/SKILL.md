@@ -45,7 +45,7 @@ Manages the active design mode for the current workspace by reading and updating
 }
 ```
 
-> **Artifact Path Convention:** Always store workspace-relative paths in `artifacts` (e.g., `"docs/design/RESEARCH.md"`, `"docs/design/OUTLINE.md"`, `"docs/design/DESIGN_DOC.md"`, `"docs/design/FEATURE_MATRIX.md"`, `"docs/design/CRITIQUE.md"`, `"docs/design/ROADMAP.md"`).
+> **Artifact Path Convention:** Always store unique workspace-relative paths in `artifacts` (deduplicate if re-running a mode, e.g., `"docs/design/RESEARCH.md"`, `"docs/design/OUTLINE.md"`, `"docs/design/DESIGN_DOC.md"`, `"docs/design/FEATURE_MATRIX.md"`, `"docs/design/CRITIQUE.md"`, `"docs/design/ROADMAP.md"`).
 
 ## Procedure
 
@@ -66,7 +66,8 @@ Manages the active design mode for the current workspace by reading and updating
      - Exclude `medium`, `platforms`, `domainTrack`, and platform-specific specs/roadmaps.
    - Tell the user the file is ready to copy into a new project directory and import with *"import design context"*.
 5. **Handle Import (*"import design context"*):**
-   - Read `.project-design/portable-context.json` (or a path provided by the user), populate `conceptSummary`, `preferences`, `decisions`, `rejectedIdeas`, and `importedFrom`, and run `project-design-intake` to lock the new workspace into its new `domainTrack`.
+   - If the workspace already has `.project-design/state.json` with `"domainLocked": true`, confirm with the user before overwriting or merging.
+   - Read `.project-design/portable-context.json` (or a path provided by the user), populate `projectDNA.title`, `conceptSummary` (including imported `targetPersona`, `designPillars`, and `researchHighlights` summary), `preferences`, `decisions`, `rejectedIdeas`, and `importedFrom`, then run `project-design-intake` to lock the new workspace into its new `domainTrack`.
 6. **Handle Exit** (*"exit design mode"*, *"design off"*):
    - Set `"mode": "off"` in `.project-design/state.json`.
    - Summarize the current `projectDNA` and any saved artifacts in `docs/design/`, and confirm normal mode is restored.

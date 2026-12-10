@@ -5,7 +5,7 @@ description: Domain track for websites, SaaS web apps, and desktop applications 
 
 # App & Web Product Design Domain Track
 
-Loaded when `projectDNA.medium` is `web-app`, `desktop-app`, or `hybrid` with a web/desktop client. Use alongside `market-research`, `design-outline`, and `design-deep-dive` to inject product-engineering depth.
+Loaded when `projectDNA.medium` is `web-app` or `desktop-app`. Use alongside `market-research`, `design-outline`, and `design-deep-dive` to inject product-engineering depth.
 
 ## Domain Lenses
 
