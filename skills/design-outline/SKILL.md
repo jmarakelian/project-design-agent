@@ -22,4 +22,4 @@ Works **interactively** with the user to lock the structural backbone of the pro
      - *Specialty Differentiators (1–3 signature bets):* The unique hooks that make this project worth choosing over rivals.
    - **High-Level Scope Boundaries:** Explicit *In for v1* vs. *Explicitly Out of Scope (Not v1)*.
 
-Update `artifacts` in `.project-design/state.json` and suggest transitioning to `deep-dive` (or `critic`) mode when the user approves the outline.
+Add `"docs/design/OUTLINE.md"` to `artifacts` in `.project-design/state.json` and suggest transitioning to `deep-dive` (or `critic`) mode when the user approves the outline.

@@ -16,5 +16,5 @@ Transitions the project from design into implementation.
    - **Milestone 2 — Table-Stakes & Platform Parity:** Baseline must-haves, accessibility, error/empty states, platform-specific polish.
    - **Milestone 3 — Specialty Differentiators & Release Prep:** Signature features, store/distribution prep, QA checklist.
    - Include a `mermaid` dependency/milestone flowchart and clear entry/exit criteria per milestone.
-3. **Exit Design Mode:** Update `.project-design/state.json` to set `"mode": "off"` and record `"ROADMAP.md"` in `artifacts`.
+3. **Exit Design Mode:** Update `.project-design/state.json` to set `"mode": "off"` and add `"docs/design/ROADMAP.md"` to `artifacts`.
 4. **Handoff Summary:** Present the milestones and remind the user they are now back in normal build mode.

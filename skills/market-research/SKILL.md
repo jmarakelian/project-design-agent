@@ -37,4 +37,4 @@ Write `docs/design/RESEARCH.md` with:
 - Platform & Technical Constraints Checklist
 - Open Questions / Assumptions to Validate
 
-Update `artifacts` in `.project-design/state.json` and suggest transitioning to `outline` mode when done.
+Add `"docs/design/RESEARCH.md"` to `artifacts` in `.project-design/state.json` and suggest transitioning to `outline` mode when done.

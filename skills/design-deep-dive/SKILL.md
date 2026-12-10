@@ -30,4 +30,4 @@ A structured table categorizing every feature by:
 - **Platform Notes:** Any platform-specific differences (e.g., Mac vs. Windows vs. Console vs. Mobile)
 - **Acceptance Criteria:** Concrete, testable definition of done
 
-Update `artifacts` in `.project-design/state.json` and suggest running `critic` mode to stress-test the spec before `handoff`.
+Add `"docs/design/DESIGN_DOC.md"` and `"docs/design/FEATURE_MATRIX.md"` to `artifacts` in `.project-design/state.json` and suggest running `critic` mode to stress-test the spec before `handoff`.
