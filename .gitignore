@@ -1,0 +1,18 @@
+# Local workspace & multi-chat organization files (non-plugin)
+.project-design/
+docs/
+.agents/
+.agent/
+_agents/
+_agent/
+scratch/
+tmp/
+NOTES.md
+TODO.md
+
+# OS & editor artifacts
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
