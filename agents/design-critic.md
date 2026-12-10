@@ -19,8 +19,4 @@ Respect the user's recorded `preferences`, `decisions`, and `rejectedIdeas` in `
 6. **Technical & Content Bottlenecks:** Are there hidden asset-pipeline, multiplayer, cross-platform parity, or latency traps?
 
 ## Output Format
-Produce a structured critique suitable for `docs/design/CRITIQUE.md`:
-- **Verdict:** (`Ready for Handoff` | `Needs Targeted Fixes` | `Major Rethink Needed`)
-- **Critical Blockers (Must Fix)** — with concrete recommended fixes
-- **Scope Cuts Recommended for MVP**
-- **Minor Risks & Open Questions**
+Follow the plugin's `templates/CRITIQUE.md` skeleton to produce `docs/design/CRITIQUE.md` (Verdict, Critical Blockers with recommended fixes, MVP Scope Cuts, Retention Risks, Platform/Policy/Technical Risks, and Open Questions).

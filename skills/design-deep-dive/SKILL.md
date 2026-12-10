@@ -9,25 +9,12 @@ Works **autonomously** from `.project-design/state.json` (respecting all recorde
 
 ## Deliverables
 
+Use the plugin's `templates/DESIGN_DOC.md` and `templates/FEATURE_MATRIX.md` skeletons to produce:
+
 ### 1. `docs/design/DESIGN_DOC.md`
-Include a shared backbone plus sections tailored to `projectDNA.medium`:
-- **Shared Backbone:**
-  - Vision, Design Pillars, & Target Audience
-  - System / Information Architecture (with `mermaid` diagram)
-  - Core Mechanics / Core Workflows (step-by-step state transitions, edge cases, failure/empty states)
-  - UI / UX / HUD & Accessibility Plan (input parity across target platforms, color/contrast, localization/subtitles)
-  - Technical & Platform Constraints (targets, offline/persistence, security/privacy, store/cert compliance)
-  - Non-Functional Targets (latency, FPS, bundle/memory budgets, observability)
-- **Medium-Specific Modules (include the matching ones):**
-  - *Games:* Moment-to-moment feel ("juice"), progression & economy curves, difficulty/pacing, content pipeline, audio/art direction.
-  - *Web / SaaS / Desktop:* Data model & entities, auth/permissions, onboarding & empty states, billing/licensing hooks, OS integration (tray, auto-update, signing).
-  - *AI Plugins / DevTools:* Trigger & invocation ergonomics, context-budget strategy, tool/MCP contracts, failure & fallback UX, sandboxing/permissions.
+Fill the shared backbone (Vision, System/IA Mermaid diagram, Core Mechanics/Workflows & Edge Cases, UI/UX/HUD & Accessibility, Security/Privacy/Telemetry, Platform Constraints & Non-Functional Targets) plus the matching domain-track sections from `projectDNA.domainTrack` (and `docs/design/backend/BACKEND_DESIGN.md` if `"backendAttached": true`).
 
 ### 2. `docs/design/FEATURE_MATRIX.md`
-A structured table categorizing every feature by:
-- **Category:** `Table-Stakes` vs. `Specialty`
-- **Priority:** `MVP` / `V1` / `Post-Launch`
-- **Platform Notes:** Any platform-specific differences (e.g., Mac vs. Windows vs. Console vs. Mobile)
-- **Acceptance Criteria:** Concrete, testable definition of done
+Categorize every feature with a unique ID (`F-01`, `F-02`, ...), `Table-Stakes` vs. `Specialty`, priority (`MVP` / `V1` / `Post-Launch`), platform notes, and testable acceptance criteria.
 
 Add `"docs/design/DESIGN_DOC.md"` and `"docs/design/FEATURE_MATRIX.md"` to `artifacts` in `.project-design/state.json` and suggest running `critic` mode to stress-test the spec before `handoff`.

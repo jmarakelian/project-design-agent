@@ -29,12 +29,6 @@ Adapt the sources and questions to the project's `medium` and `platforms`:
 
 ## Output (`docs/design/RESEARCH.md`)
 
-Write `docs/design/RESEARCH.md` with:
-- Executive Summary & Top 3 Strategic Opportunities
-- Market & Demand Landscape
-- Competitor Teardown Matrix (Markdown table + key takeaways)
-- Topic / Domain Insights
-- Platform & Technical Constraints Checklist
-- Open Questions / Assumptions to Validate
+Use the plugin's `templates/RESEARCH.md` skeleton to write `docs/design/RESEARCH.md` (Executive Summary, Market & Demand, Competitor Teardown Matrix, Topic/Domain Insights, Platform/Technical Constraints, Open Questions).
 
 Add `"docs/design/RESEARCH.md"` to `artifacts` in `.project-design/state.json` and suggest transitioning to `outline` mode when done.

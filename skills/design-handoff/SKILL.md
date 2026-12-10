@@ -17,12 +17,7 @@ Transitions the project from design into implementation—only after passing rea
    - **Backend Companion Check:** If `"backendAttached": true`, ensure `docs/design/backend/BACKEND_DESIGN.md` and `BACKEND_FEATURE_MATRIX.md` are included and generate/sync `docs/design/backend/BACKEND_ROADMAP.md`.
 
 2. **Generate `docs/design/ROADMAP.md` (with 1:1 MVP Traceability):**
-   - **Milestone 0 — Foundation & Skeleton:** Repo setup, target platform build pipeline, health/smoke check, core state/data layer.
-   - **Milestone 1 — Vertical Slice (MVP Core Loop):** Smallest end-to-end playable/usable slice proving the primary value loop.
-   - **Milestone 2 — Table-Stakes & Platform Parity:** Baseline must-haves, accessibility, error/empty states, platform-specific polish.
-   - **Milestone 3 — Specialty Differentiators & Release Prep:** Signature features, store/distribution prep, QA checklist.
-   - Include a `mermaid` dependency/milestone flowchart and clear entry/exit criteria per milestone.
-   - **MVP Traceability Check:** Verify every `MVP` row in `docs/design/FEATURE_MATRIX.md` maps to a specific milestone above (zero orphaned MVP items).
+   Use the plugin's `templates/ROADMAP.md` skeleton (Milestone Dependency Graph, M0–M3 scope & exit criteria, and the **1:1 MVP Feature Traceability** table confirming every `MVP` row in `docs/design/FEATURE_MATRIX.md` maps to a milestone).
 
 3. **Exit Design Mode:**
    - Update `.project-design/state.json` to set `"mode": "off"` and add `"docs/design/ROADMAP.md"` (plus `"docs/design/backend/BACKEND_ROADMAP.md"` if `backendAttached` is `true`) to `artifacts`.
