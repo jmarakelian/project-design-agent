@@ -29,10 +29,12 @@ Manages the active design mode for the current workspace by reading and updating
     "valueLoop": "",
     "businessModel": "",
     "maturity": "",
-    "domainTracks": [],
+    "domainTrack": "",
+    "domainLocked": false,
     "inferredFields": []
   },
   "conceptSummary": "",
+  "importedFrom": "",
   "preferences": [],
   "decisions": [],
   "rejectedIdeas": [],
@@ -53,9 +55,16 @@ Manages the active design mode for the current workspace by reading and updating
    - Update `"mode"` and `"updatedAt"` in `.project-design/state.json` (create the file with defaults if missing).
    - If `"projectDNA.medium"` is empty and the user has provided an idea (or is entering `research`/`outline`/`deep-dive`), run `project-design-intake` first to classify the project.
    - Briefly confirm the mode switch in 1 line, then immediately begin executing in that mode (load the corresponding mode skill: `design-spark`, `market-research`, `design-outline`, `design-deep-dive`, `design-handoff`, or invoke `design-critic` for `critic`).
-   - Whenever executing `research`, `outline`, or `deep-dive`, also load the matching domain track skill(s) from `projectDNA.domainTracks` / `projectDNA.medium` (`game-design`, `app-product-design`, `plugin-tool-design`).
+   - Whenever executing `research`, `outline`, or `deep-dive`, load **only** the locked `projectDNA.domainTrack` skill (`game-design`, `app-product-design`, or `plugin-tool-design`). If `projectDNA.domainLocked` is `true` and the user asks to design for a different domain type, explain that this workspace is locked to `<domainTrack>` and offer to run **export** so they can continue in a new project directory.
    - When `critic` mode completes, ensure `"docs/design/CRITIQUE.md"` is added to `artifacts` and `"criticVerdict"` is updated in `.project-design/state.json`.
    - At natural stopping points in a mode, suggest the logical next mode without forcing it.
-4. **Handle Exit** (*"exit design mode"*, *"design off"*):
+4. **Handle Export (*"export design context"*, *"design export"*):**
+   - Write `.project-design/portable-context.json` containing **only** domain-agnostic, transferable context from `state.json` and `docs/design/`:
+     - `title`, `conceptSummary`, `targetPersona`, `designPillars`, `preferences`, `decisions` (filtered to non-platform-specific ones), `rejectedIdeas`, and `researchHighlights`.
+     - Exclude `medium`, `platforms`, `domainTrack`, and platform-specific specs/roadmaps.
+   - Tell the user the file is ready to copy into a new project directory and import with *"import design context"*.
+5. **Handle Import (*"import design context"*):**
+   - Read `.project-design/portable-context.json` (or a path provided by the user), populate `conceptSummary`, `preferences`, `decisions`, `rejectedIdeas`, and `importedFrom`, and run `project-design-intake` to lock the new workspace into its new `domainTrack`.
+6. **Handle Exit** (*"exit design mode"*, *"design off"*):
    - Set `"mode": "off"` in `.project-design/state.json`.
    - Summarize the current `projectDNA` and any saved artifacts in `docs/design/`, and confirm normal mode is restored.

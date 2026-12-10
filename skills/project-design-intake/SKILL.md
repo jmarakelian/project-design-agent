@@ -10,7 +10,7 @@ Classifies the user's project before deep research or design so every downstream
 ## The 4 DNA Dimensions
 
 1. **Medium & Platforms:**
-   - Examples: `web-app`, `mobile-game` (iOS/Android), `pc-console-game` (macOS/Linux/Windows/Switch/PS5/Xbox), `desktop-app` (macOS/Windows/Linux), `ai-plugin` (Antigravity/IDE/MCP/Browser extension), `cli-devtools`, `hybrid` (e.g., cross-platform game + companion web app).
+   - Examples: `web-app`, `mobile-game` (iOS/Android), `pc-console-game` (macOS/Linux/Windows/Switch/PS5/Xbox), `desktop-app` (macOS/Windows/Linux), `ai-plugin` (Antigravity/IDE/MCP/Browser extension), `cli-devtools`.
 2. **Primary Value Loop:**
    - What brings the user/player back? (e.g., *core gameplay loop & progression*, *productivity/creative workflow*, *automation/agentic trigger*, *social/multiplayer interaction*, *utility/data insight*).
 3. **Distribution & Business Model:**
@@ -23,13 +23,14 @@ Classifies the user's project before deep research or design so every downstream
 - **In `spark` or `outline` mode (Interactive):** If the user's prompt leaves 2+ key dimensions unclear (especially platform or value loop), ask **at most 3–4 crisp questions** (or use `ask_question` for clear choices) before locking `projectDNA`.
 - **In `research` or `deep-dive` mode (Autonomous):** Infer sensible defaults from the prompt, record them in `.project-design/state.json` under `projectDNA` (marking inferred fields), and proceed immediately without stalling.
 
-## Output & Domain Track Routing
+## Output & Domain Track Lock
 
-Update `.project-design/state.json` with the populated `projectDNA` object (including `"domainTracks"`), then load the matching domain track skill(s) for all downstream `research`, `outline`, and `deep-dive` work:
+Update `.project-design/state.json` with the populated `projectDNA` object, set `"domainTrack"` to the single matching skill below, and set `"domainLocked": true`:
 
-| `projectDNA.medium` | Domain Track Skill to Load |
+| `projectDNA.medium` | Locked `domainTrack` Skill |
 | :--- | :--- |
 | `mobile-game`, `pc-console-game`, `web-game` | `game-design` |
 | `web-app`, `desktop-app` | `app-product-design` |
 | `ai-plugin`, `cli-devtools` | `plugin-tool-design` |
-| `hybrid` / multi-surface | Load every matching domain track (e.g., `game-design` + `app-product-design`) |
+
+Each working directory is locked to **one** domain track. If the project also needs a companion surface in a different domain (e.g., a companion website for a game), keep this directory locked to its primary track and use **export design context** (`.project-design/portable-context.json`) to carry the shared vision, pillars, preferences, and decisions into a new project directory.

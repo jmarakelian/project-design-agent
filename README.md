@@ -16,9 +16,11 @@ Switch modes naturally in chat (e.g., *"Enter spark mode"*, *"Switch to research
 | `handoff` | Autonomous | Locks the design spec, generates an ordered build roadmap, and exits design mode. | `docs/design/ROADMAP.md` |
 | `off` | — | Exits design mode and restores normal coding behavior. | Brief status recap |
 
-## State & Artifacts
+## State, Domain Lock & Cross-Domain Export
 
-- **Mode & Project DNA State:** `.project-design/state.json` in your target project workspace.
+- **Mode & Project DNA State:** `.project-design/state.json` in your target project workspace (also persists `preferences`, `decisions`, and `rejectedIdeas` across chats).
+- **Workspace Domain Lock:** Once a project is classified, its working directory locks to **one** domain track (`game-design`, `app-product-design`, or `plugin-tool-design`) so design specs stay focused and consistent.
+- **Cross-Domain Export / Import:** Say *"export design context"* to generate `.project-design/portable-context.json` (carrying over your title, `conceptSummary`, target persona, design pillars, preferences, decisions, rejected ideas, and research highlights—without old platform baggage). Copy it into a new project directory and say *"import design context"* to start a new domain track from that shared foundation.
 - **Design Deliverables:** Written as structured Markdown + Mermaid diagrams under `docs/design/`.
 
 ## Installing / Using Locally
